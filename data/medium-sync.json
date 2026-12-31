@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-30T13:36:15.044Z",
+  "lastSyncedAt": "2026-12-31T13:50:11.500Z",
   "mode": "import_queue",
   "account": {
     "profile": "https://medium.com/@kumaraniketn",
@@ -6550,7 +6550,7 @@
       "status": "queued",
       "mediumStoryId": null,
       "mediumUrl": null,
-      "lastAttemptedAt": "2026-12-30T13:36:14.950Z",
+      "lastAttemptedAt": "2026-12-31T13:50:11.438Z",
       "lastSuccessAt": null,
       "retryCount": 0,
       "error": null,
@@ -6570,7 +6570,7 @@
       "status": "queued",
       "mediumStoryId": null,
       "mediumUrl": null,
-      "lastAttemptedAt": "2026-12-30T13:36:15.043Z",
+      "lastAttemptedAt": "2026-12-31T13:50:11.499Z",
       "lastSuccessAt": null,
       "retryCount": 0,
       "error": null,
